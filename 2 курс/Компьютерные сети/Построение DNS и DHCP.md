@@ -1,0 +1,7 @@
+![[Pasted image 20261207134809.png]]
+![[Pasted image 20261207134845.png]]
+![[Pasted image 20261207134900.png]]
+![[Pasted image 20261207135110.png]]
+![[Pasted image 20261207134959.png]]
+![[Pasted image 20261207135024.png]]
+![[Pasted image 20261207134923.png]]
